@@ -820,6 +820,118 @@
 
 
 
+    /*---------------
+        Feedbacks
+    ---------------*/
+    .feedbacks
+    {
+        .btns
+        {
+            gap: var(--inner_gap);
+        }
+    }
+
+
+
+    /*-------------
+        Session
+    -------------*/
+    .session
+    {
+        .cont
+        {
+            align-items: center;
+            flex-direction: column;
+            flex-wrap: nowrap;
+            gap: var(--block_padding);
+        }
+
+
+        .photo
+        {
+            width: 560px;
+            max-width: 100%;
+        }
+
+
+        .data
+        {
+            width: 560px;
+            max-width: 100%;
+        }
+
+
+        ul
+        {
+            margin-top: var(--block_padding_s);
+        }
+
+
+        .messengers
+        {
+            margin-top: var(--block_padding_s);
+        }
+    }
+
+
+
+    /*---------------
+        Materials
+    ---------------*/
+    .materials
+    {
+        .filter
+        {
+            gap: var(--inner_gap);
+
+            margin-bottom: var(--block_padding_s);
+
+
+            .btn
+            {
+                padding-inline: var(--inner_gap);
+
+                font-size: var(--font_size_s);
+            }
+        }
+
+
+        .row
+        {
+            align-items: stretch;
+            flex-direction: column-reverse;
+            gap: var(--block_padding_s);
+        }
+
+
+        .article
+        {
+            .image
+            {
+                width: 250px;
+            }
+        }
+
+
+        .categories
+        {
+            width: 100%;
+            padding-bottom: var(--inner_gap);
+
+
+            .links
+            {
+                flex-direction: row;
+                flex-wrap: wrap;
+                gap: var(--inner_gap_s) var(--inner_gap_l);
+
+                margin-top: var(--inner_gap_s);
+            }
+        }
+    }
+
+
+
     /*------------
         Footer
     ------------*/

@@ -296,4 +296,87 @@
             padding: var(--block_padding_s);
         }
     }
+
+
+
+    /*-------------
+        Session
+    -------------*/
+    .session
+    {
+        .title
+        {
+            font-size: var(--font_size_title_s);
+        }
+
+
+        .sub_title
+        {
+            font-size: var(--font_size_title_xs);
+        }
+
+
+        ul
+        {
+            margin-top: var(--block_padding);
+        }
+
+
+        .messengers
+        {
+            margin-top: var(--block_padding);
+        }
+    }
+
+
+
+    /*---------------
+        Materials
+    ---------------*/
+    .materials
+    {
+        .row
+        {
+            gap: var(--inner_gap);
+        }
+
+
+        .article
+        {
+            .image
+            {
+                width: 200px;
+            }
+
+
+            .name
+            {
+                font-size: var(--font_size_title_xs);
+            }
+        }
+
+
+        .categories
+        {
+            width: 300px;
+
+
+            .title
+            {
+                font-size: var(--font_size_title_xs);
+            }
+
+
+            .links
+            {
+                font-size: var(--font_size);
+
+
+                .count
+                {
+                    font-size: var(--font_size_s);
+                }
+            }
+        }
+    }
 }

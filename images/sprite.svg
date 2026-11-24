@@ -28,4 +28,8 @@
   <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3.51362 8.53" id="ic_sep">
     <path d="M0.423999 0.264999L2.924 4.265L0.423999 8.265" stroke="currentColor"></path>
   </symbol>
+  <symbol fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 12" id="ic_eye">
+    <path d="M1 6C2.8 2.8 6 1 10 1C14 1 17.2 2.8 19 6C17.2 9.2 14 11 10 11C6 11 2.8 9.2 1 6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
+    <circle cx="10" cy="6" r="2.4" stroke="currentColor" stroke-width="1.6"></circle>
+  </symbol>
 </svg>

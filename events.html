@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8">
+
+		<!-- Adapting the page for mobile devices -->
+		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+		<!-- Prohibition of phone number recognition -->
+		<meta name="format-detection" content="telephone=no">
+
+		<!-- Page title -->
+		<title>Заголовок страницы</title>
+
+		<!-- Meta description -->
+		<meta name="description" content="">
+
+		<!-- Meta Keywords -->
+		<meta name="keywords" content="">
+
+		<!-- Site icon, size 32x32, transparency supported. Recommended format: .ico or .png -->
+		<link rel="shortcut icon" href="favicon.ico">
+
+		<!-- Changing the color of the mobile browser panel -->
+		<meta name="msapplication-TileColor" content="#333333">
+		<meta name="theme-color" content="#333333">
+
+		<!-- Preloading the main font -->
+		<link rel="preload" href="fonts/FuturaPT-Book.woff2" as="font" type="font/woff2" crossorigin>
+		<link rel="preload" href="fonts/FuturaPT-Demi.woff2" as="font" type="font/woff2" crossorigin>
+
+		<!-- Connecting style files -->
+		<link rel="stylesheet" href="css/reset.css">
+		<link rel="stylesheet" href="css/swiper-bundle.min.css">
+		<link rel="stylesheet" href="css/swiper.css">
+		<link rel="stylesheet" href="css/fancybox.css">
+		<link rel="stylesheet" href="css/styles.css">
+		<link rel="stylesheet" href="css/fonts.css">
+
+		<link rel="stylesheet" href="css/response_1279.css" media="print, (max-width: 1279px)">
+		<link rel="stylesheet" href="css/response_1023.css" media="print, (max-width: 1023px)">
+		<link rel="stylesheet" href="css/response_767.css" media="print, (max-width: 767px)">
+	</head>
+
+	<body>
+		<div class="wrap">
+			<div class="main">
+				<section class="top_banner">
+					<div class="cont">
+						<div class="title">Диагностика Вашей ситуации: узнай, что делать!</div>
+
+						<button class="btn">
+							<span>пройти тест!</span>
+						</button>
+					</div>
+				</section>
+
+				<header>
+					<button type="button" class="close_btn" aria-label="Закрыть меню">
+						<svg class="icon"><use href="images/sprite.svg#ic_close"></use></svg>
+					</button>
+
+					<div class="top">
+						<div class="cont">
+							<div class="logo">
+								<img src="images/logo.png" alt="">
+
+								<span>Центр романа<br> винилова</span>
+							</div>
+
+							<button type="button" class="city_btn" data-open-modal="city_modal">
+								<span>Выбери город</span>
+
+								<svg class="icon"><use xlink:href="images/sprite.svg#ic_arr_ver"></use></svg>
+							</button>
+
+							<div class="phone">
+								<a href="tel:+7 (983) 000 111 6">+7 (983) 000 111 6</a>
+							</div>
+
+							<button class="callback_btn">
+								<span>Перезвоните мне</span>
+
+								<svg class="icon"><use xlink:href="images/sprite.svg#ic_phone"></use></svg>
+							</button>
+						</div>
+					</div>
+
+					<div class="bottom">
+						<div class="cont">
+							<nav class="menu">
+								<div class="item">
+									<a href="/" class="primary">Консультация</a>
+								</div>
+
+								<div class="item">
+									<a href="/" class="primary">Premium доступ</a>
+								</div>
+
+								<div class="item">
+									<a href="/">Продукты</a>
+								</div>
+
+								<div class="item">
+									<a href="/">Обучение</a>
+								</div>
+
+								<div class="item">
+									<a href="/">Отзывы</a>
+								</div>
+
+								<div class="item">
+									<a href="/">Команда</a>
+								</div>
+
+								<div class="item">
+									<a href="/">Расписание</a>
+								</div>
+
+								<div class="item">
+									<a href="/">Материалы</a>
+								</div>
+
+								<div class="item">
+									<a href="/">Контакты</a>
+								</div>
+							</nav>
+						</div>
+					</div>
+				</header>
+
+
+				<section class="mob_header">
+					<div class="cont">
+						<div class="logo">
+							<img src="images/logo.png" alt="">
+
+							<span>Центр романа<br> винилова</span>
+						</div>
+
+						<button type="button" class="city_btn" data-open-modal="city_modal">
+							<span>Выбери город</span>
+
+							<svg class="icon"><use href="images/sprite.svg#ic_arr_ver"></use></svg>
+						</button>
+
+						<button type="button" class="mob_menu_btn" aria-label="Меню">
+							<span></span>
+						</button>
+					</div>
+				</section>
+
+
+				<section class="page_head">
+					<div class="cont">
+						<div class="breadcrumbs">
+							<a href="/">
+								<svg class="icon"><use href="images/sprite.svg#ic_home"></use></svg>
+
+								<span>Главная</span>
+							</a>
+
+							<svg class="sep"><use href="images/sprite.svg#ic_sep"></use></svg>
+
+							<span class="current">Расписание</span>
+						</div>
+					</div>
+				</section>
+
+
+				<section class="quote block">
+					<div class="cont">
+						<picture class="image">
+							<img src="images/quote_img.jpg" alt="" decoding="async" fetchpriority="high" class="cover">
+						</picture>
+
+						<div class="data">
+							<div class="text">
+								<p>Откажись от идеи стать кем-то другим потому, что ты уже — настоящее произведение искусства.</p>
+							</div>
+
+							<div class="author">Роман Винилов</div>
+						</div>
+					</div>
+				</section>
+
+
+				<section class="schedule white block l_m">
+					<div class="cont">
+						<div class="block_head centered">
+							<h1 class="title">Расписание мероприятий<br> Центра Романа Винилова</h1>
+
+							<div class="desc">
+								<p>Нашему проекту уже 20 лет и мы активно проводим<br> живые мероприятия в городах России, СНГ и ЕС.</p>
+							</div>
+
+							<a href="/" class="all_cities">Показать все города</a>
+						</div>
+
+						<!-- Есть мероприятия в выбранном городе -->
+						<!-- <div class="events">
+							<div class="event">
+								<div class="info">
+									<div class="type">Интенсив</div>
+
+									<div class="name">Точка отсчета. Быть мужчиной</div>
+
+									<div class="date">16.10.2016 <span>г.</span> Москва</div>
+								</div>
+
+								<div class="contacts">
+									<div><b>Организатор:</b> Дмитрий Буланов</div>
+
+									<div><b>Телефон:</b> <a href="tel:+79830001116">+7(983) 000-111-6</a></div>
+
+									<div><b>Почта:</b> <a href="mailto:couch@romanvinilov.ru">couch@romanvinilov.ru</a></div>
+								</div>
+
+								<div class="bottom">
+									<button type="button" class="btn" data-open-modal="request_modal">
+										<span>Оставить заявку</span>
+									</button>
+
+									<a href="/" class="more_btn">
+										<span>Подробнее</span>
+									</a>
+
+									<div class="places">Осталось 2 места</div>
+								</div>
+							</div>
+						</div> -->
+
+						<div class="no_events">
+							<div class="text">В Москве нет запланированных событий</div>
+
+							<button type="button" class="city_btn" data-open-modal="city_modal">Выбрать другой город</button>
+						</div>
+					</div>
+				</section>
+
+
+				<section class="city_request">
+					<div class="cont">
+						<h2 class="title">Если вашего города нет в расписании,<br> то оставьте заявку в этой форме</h2>
+
+						<form action="" class="form">
+							<div class="line">
+								<div class="field">
+									<input type="email" name="" value="" class="input" placeholder="Электронная почта">
+								</div>
+							</div>
+
+							<div class="line">
+								<div class="field">
+									<input type="text" name="" value="" class="input" placeholder="Ваше имя">
+								</div>
+							</div>
+
+							<div class="line">
+								<div class="field">
+									<input type="tel" name="" value="" class="input" placeholder="Ваш телефон">
+								</div>
+							</div>
+
+							<div class="notice">
+								<p>Если Вы хотите стать организатором мероприятий в своём городе, то свяжитесь с нами по телефону <a href="tel:+79830001116">+7 983 000 111 6</a></p>
+							</div>
+
+							<button type="submit" class="submit_btn">
+								<span>Отправить</span>
+							</button>
+						</form>
+					</div>
+				</section>
+			</div>
+
+
+			<footer>
+				<div class="cont">
+					<div class="phone">
+						<div class="label">Контактный телефон</div>
+
+						<a href="tel:+79830001116">+7 983 000 111 6</a>
+					</div>
+
+					<div class="site">
+						<div class="label">сайт проекта</div>
+
+						<a href="https://rvcouch.ru/" target="_blank" rel="noopener nofollow">RVCouch.ru</a>
+					</div>
+
+					<div class="copyright">
+						<p>&copy; 2006 - 2026, ИП Винилов</p>
+
+						<p>ОГРНИП 315547600093570, ИНН 540301768363</p>
+					</div>
+
+					<div class="messengers">
+						<div class="label">Или напишите нам в мессенджеры →</div>
+
+						<div class="links">
+							<a href="/" target="_blank" class="vk" rel="noopener nofollow">
+								<img src="images/ic_vk.svg" alt="">
+							</a>
+
+							<a href="/" target="_blank" class="dzen" rel="noopener nofollow">
+								<img src="images/ic_dzen.svg" alt="">
+							</a>
+
+							<a href="/" target="_blank" class="tg" rel="noopener nofollow">
+								<img src="images/ic_telegram.svg" alt="">
+							</a>
+
+							<a href="/" target="_blank" class="youtube" rel="noopener nofollow">
+								<img src="images/ic_youtube.svg" alt="">
+							</a>
+						</div>
+					</div>
+
+					<div class="age">Отношения и кризис. Возрастные ограничения <span>18+</span></div>
+
+					<nav class="menu">
+						<a href="/">Политика конфиденциальности</a>
+
+						<a href="/">Согласие с рассылкой</a>
+
+						<a href="/">Отказ от ответственности</a>
+
+						<a href="/">Политика возврата</a>
+
+						<a href="/">Оферта</a>
+					</nav>
+
+					<div class="company">Roman Vinilov Incorporated</div>
+				</div>
+			</footer>
+
+
+			<div class="overlay"></div>
+		</div>
+
+
+		<dialog class="modal" id="city_modal">
+			<div class="wrapper">
+				<div class="inner">
+					<button type="button" class="close_btn" data-close-modal>
+						<svg class="icon"><use href="images/sprite.svg#ic_close"></use></svg>
+					</button>
+
+					<div class="modal_title">Выберите ваш город:</div>
+
+					<div class="cities">
+						<button type="button">Москва</button>
+
+						<button type="button">Санкт-Петербург</button>
+
+						<button type="button">Новосибирск</button>
+
+						<button type="button">Екатеринбург</button>
+
+						<button type="button">Омск</button>
+
+						<button type="button">Красноярск</button>
+
+						<button type="button">Сочи</button>
+
+						<button type="button">Гамбург</button>
+
+						<button type="button">Белек</button>
+
+						<button type="button">Хельсинки</button>
+
+						<button type="button">Алматы</button>
+
+						<button type="button">Дубаи, ОАЭ</button>
+
+						<button type="button">Тайланд</button>
+					</div>
+				</div>
+			</div>
+		</dialog>
+
+
+		<dialog class="modal form_modal" id="request_modal">
+			<div class="wrapper">
+				<div class="inner">
+					<button type="button" class="close_btn" data-close-modal aria-label="Закрыть">
+						<svg class="icon"><use href="images/sprite.svg#ic_close"></use></svg>
+					</button>
+
+					<div class="modal_title">Заполните все поля</div>
+
+					<form action="" class="form">
+						<input type="text" name="name" class="input" placeholder="Имя" required>
+
+						<input type="tel" name="phone" class="input" placeholder="+7" required>
+
+						<input type="text" name="telegram" class="input" placeholder="Ник в Telegram" required>
+
+						<textarea name="story" placeholder="Ваша история" required></textarea>
+
+						<label class="checkbox agree">
+							<input type="checkbox" name="agree" required>
+
+							<div class="check">
+								<svg class="icon"><use href="images/sprite.svg#ic_check"></use></svg>
+							</div>
+
+							<span>Политика конфиденциальности</span>
+						</label>
+
+						<div class="captcha">
+							<label class="checkbox">
+								<input type="checkbox" name="captcha">
+
+								<div class="check">
+									<svg class="icon"><use href="images/sprite.svg#ic_check"></use></svg>
+								</div>
+
+								<span><b>Я не робот</b><br> Нажмите, чтобы продолжить</span>
+							</label>
+						</div>
+
+						<button type="submit" class="submit_btn">
+							<span>Оставить заявку</span>
+						</button>
+					</form>
+				</div>
+			</div>
+		</dialog>
+
+
+		<!-- Connecting javascript files -->
+		<script src="js/functions.js"></script>
+		<script src="js/swiper-bundle.min.js"></script>
+		<script src="js/fancybox.js"></script>
+		<script src="js/fancybox.ru_RU.js"></script>
+		<script src="js/maska.min.js"></script>
+		<script src="js/scripts.js"></script>
+	</body>
+</html>
