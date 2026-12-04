@@ -646,8 +646,8 @@
         .cont
         {
             align-items: flex-start;
-
             --gap: var(--inner_gap_s);
+
             --image_size: 80px;
         }
 
@@ -656,7 +656,7 @@
         {
             gap: var(--inner_gap_s);
 
-            padding-top: 0;
+            padding-block: 0;
 
 
             &::before
@@ -896,6 +896,21 @@
             flex-direction: column;
             flex-wrap: nowrap;
         }
+
+
+        .swiper
+        {
+            margin-top: var(--block_padding_s);
+
+            --spaceBetween: var(--inner_gap_s);
+            --slidesPerView: 2;
+        }
+
+
+        .swiper-slide
+        {
+            gap: var(--inner_gap_s);
+        }
     }
 
 
@@ -1073,6 +1088,90 @@
             {
                 font-size: var(--font_size);
             }
+        }
+    }
+
+
+
+    /*------------------
+        Article info
+    ------------------*/
+    .article_info
+    {
+        padding-top: var(--block_padding_s);
+
+
+        .links
+        {
+            margin-bottom: var(--block_padding_s);
+
+            font-size: var(--font_size);
+        }
+
+
+        .title
+        {
+            font-size: var(--font_size_title_xs);
+        }
+
+
+        .rubric
+        {
+            font-size: var(--font_size);
+        }
+
+
+        .text_block
+        {
+            margin-top: var(--block_padding_s);
+
+
+            h2
+            {
+                margin-bottom: var(--inner_gap);
+
+                font-size: var(--font_size_xl);
+            }
+
+
+            .image
+            {
+                margin-block: var(--inner_gap) var(--block_padding_s);
+            }
+        }
+    }
+
+
+
+    /*--------------------
+        Article author
+    --------------------*/
+    .article_author
+    {
+        .info
+        {
+            padding-block: var(--block_padding_s);
+
+
+            .cont
+            {
+                --gap: var(--inner_gap_s);
+
+                --image_size: 80px;
+            }
+        }
+
+
+        .text
+        {
+            gap: var(--inner_gap_s);
+        }
+
+
+        .btn
+        {
+            width: 100%;
+            margin-top: var(--block_padding_s);
         }
     }
 

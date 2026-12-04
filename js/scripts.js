@@ -179,6 +179,29 @@ document.addEventListener('DOMContentLoaded', function() {
 	}
 
 
+	// Feedbacks slider
+	const feedbacksSlider = document.querySelector('.feedbacks .swiper')
+
+	if (feedbacksSlider) {
+		new Swiper(feedbacksSlider, {
+			loop: false,
+			speed: 500,
+			watchSlidesProgress: true,
+			slideActiveClass: 'active',
+			slideVisibleClass: 'visible',
+			spaceBetween: getCssVar(feedbacksSlider, '--spaceBetween'),
+			slidesPerView: getCssVar(feedbacksSlider, '--slidesPerView'),
+			a11y: swiperA11y,
+			pagination: {
+				el: feedbacksSlider.querySelector('.swiper-pagination'),
+				type: 'bullets',
+				clickable: true,
+				bulletActiveClass: 'active'
+			}
+		})
+	}
+
+
 	// World map: tooltip with the flag and the number of students
 	const worldMap = document.querySelector('.world_map .map')
 

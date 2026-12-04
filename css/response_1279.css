@@ -299,6 +299,21 @@
 
 
 
+    /*---------------
+        Feedbacks
+    ---------------*/
+    .feedbacks
+    {
+        .swiper
+        {
+            margin-top: var(--block_padding);
+
+            --spaceBetween: var(--block_padding_s);
+        }
+    }
+
+
+
     /*-------------
         Session
     -------------*/

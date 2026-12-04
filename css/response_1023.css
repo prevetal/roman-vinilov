@@ -829,6 +829,13 @@
         {
             gap: var(--inner_gap);
         }
+
+
+        .swiper
+        {
+            --spaceBetween: var(--inner_gap);
+            --slidesPerView: 3;
+        }
     }
 
 
@@ -982,6 +989,7 @@
         .cont
         {
             --gap: var(--inner_gap_l);
+
             --image_size: 150px;
         }
 

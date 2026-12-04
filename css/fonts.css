@@ -21,3 +21,14 @@
     font-display: swap;
     src: url('../fonts/FuturaPT-Demi.woff2') format('woff2');
 }
+
+
+@font-face
+{
+    font-family: 'FuturaPT';
+    font-weight: 700;
+    font-style: normal;
+
+    font-display: swap;
+    src: url('../fonts/FuturaPT-Bold.woff2') format('woff2');
+}
